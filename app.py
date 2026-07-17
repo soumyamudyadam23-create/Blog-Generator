@@ -1,3 +1,5 @@
+import sys
+print(sys.executable)
 import streamlit as st
 from utils import page_header
 from blog_generator import generative_blog
@@ -26,6 +28,3 @@ if st.button("Generator Blog"):
         with st.spinner("Generating..."):
             result = generative_blog(topic,tone,length,audience,temperature)
         st.markdown(result)
-
-
-

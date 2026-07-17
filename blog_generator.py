@@ -17,3 +17,4 @@ def generative_blog(topic,tone,length,audience,temperature):
     )
     response = llm.invoke(prompt)
     return response.content
+ 
